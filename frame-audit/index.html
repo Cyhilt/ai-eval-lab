@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>首尾帧都正常，中间呢？ · Cyhilt</title>
+<link rel="stylesheet" href="../assets/style.css"><body>
+<header><div><b>CYHILT / EVAL LAB</b><nav><a href="../frame-audit/index.html" class="active">视频抽帧</a><a href="../search-review/index.html" class="">商品复核</a><a href="../audio-validation/index.html" class="">音频验证</a></nav></div></header>
+<main><div class="head"><div class="kicker">01 &nbsp; / &nbsp; VIDEO QUALITY</div><h1>首尾帧都正常，中间呢？</h1><p>在 18 条合成短片上比较外观缺失检出效果，再用独立的时间窗口模拟检查短暂异常。</p></div>
+<div class="stats" id="stats" aria-live="polite"></div>
+
+<div class="grid"><section class="box">
+<div class="row"><h2>样本回放</h2><select id="case" aria-label="选择视频样本"></select></div>
+<video id="player" muted playsinline controls preload="metadata"></video>
+<div class="controls"><button id="start">首帧</button><button id="mid">2.5 秒</button><button id="end">末帧</button><button id="jump">首个异常帧</button></div>
+<p id="task"></p><div class="note" id="evidence"></div></section>
+<section class="box"><div class="row"><h2>抽帧策略</h2><small>每秒检查帧数</small></div>
+<div class="controls" id="rates"></div><p id="decision"></p>
+<div class="sep"></div><div class="row"><h2>异常只持续一瞬</h2><span class="tag" id="ms"></span></div>
+<p class="small">假设一次缺失在 5 秒视频中的每个合法起点等可能出现。</p>
+<input type="range" min="1" max="20" value="2" id="duration" aria-label="异常帧数">
+<div id="sweep"></div><div class="note" id="phase"></div></section></div>
+<div class="note">实验范围　使用固定杯身区域和颜色阈值检测星形图案。指令标签是制作样本时设定的，遮挡到片尾时保留人工复核。<a href="results.csv" download>下载测量明细 ↓</a></div>
+<footer>Cyhilt &nbsp; / &nbsp; AI 辅助实践 · 合成或模拟数据 · 全部计算在本地完成</footer></main>
+<script src="../assets/common.js"></script><script src="signals.js"></script><script src="app.js"></script></body></html>

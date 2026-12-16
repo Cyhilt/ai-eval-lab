@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>同样标价 9.9 元，能买到什么？ · Cyhilt</title>
+<link rel="stylesheet" href="../assets/style.css"><body>
+<header><div><b>CYHILT / EVAL LAB</b><nav><a href="../frame-audit/index.html" class="">视频抽帧</a><a href="../search-review/index.html" class="active">商品复核</a><a href="../audio-validation/index.html" class="">音频验证</a></nav></div></header>
+<main><div class="head"><div class="kicker">02 &nbsp; / &nbsp; SEARCH QUALITY</div><h1>同样标价 9.9 元，能买到什么？</h1><p>逐条核对搜索卡片、主图和结算信息。修改模拟初判后，指标会根据固定参考标签重新计算。</p></div>
+<div class="stats" id="stats" aria-live="polite"></div>
+
+<div class="grid"><section class="box">
+<div class="row"><h2>样本复核</h2><select id="case" aria-label="选择商品样本"></select></div>
+<div class="controls" id="cats"></div>
+<h2 id="product"></h2><dl id="evidence"></dl>
+<small>你的初判</small><div class="controls" id="verdict"></div>
+<div class="note" id="feedback"></div></section>
+<section class="box"><div class="row"><h2>错误分布</h2><button id="reset">还原初判</button></div>
+<table><thead><tr><th>核查项</th><th>误判</th><th>漏判</th><th>待核验</th></tr></thead><tbody id="breakdown"></tbody></table>
+<p id="summary"></p><div class="sep"></div>
+<h3>逐条回查</h3><div id="errors" class="controls"></div>
+<p class="small">待核验不计入精确率和召回率。筛选仅切换左侧样本，右侧统计全部 18 条。</p>
+<div class="controls"><button class="main" id="export">导出本次复核 ↓</button><a download href="review.xlsx">原始 Excel ↓</a></div></section></div>
+<div class="note">判断原则　用可核对的展示冲突作为证据。低价、配色相似或兼容性说明本身不足以认定有问题。所有品牌与情形均为虚构。</div>
+<footer>Cyhilt &nbsp; / &nbsp; AI 辅助实践 · 合成或模拟数据 · 全部计算在本地完成</footer></main>
+<script src="../assets/common.js"></script><script src="cases.js"></script><script src="app.js"></script></body></html>
